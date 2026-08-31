@@ -40,6 +40,7 @@ document.getElementById('signupForm').addEventListener('submit', function(event)
   localStorage.setItem('user', JSON.stringify(user));
 
   alert("Signup successful! User info saved.");
+  window.location.href = "index-2.html";
 });
 function toggleDarkMode() {
     const body = document.body;
